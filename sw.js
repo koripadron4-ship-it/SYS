@@ -1,6 +1,6 @@
 // Offline support: keeps the app and its fonts on the device.
 // Bump V when you publish a new version so phones pick it up.
-const V = 'yps-v120';
+const V = 'yps-v124';
 const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png', 'apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
